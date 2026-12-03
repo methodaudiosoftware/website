@@ -54,7 +54,7 @@
             </ul>
             <div class="buy">
               <div class="price">$9 <small>USD</small></div>
-              <a class="btn" href="#" data-product="method-clipper">Buy now</a>
+              <button class="btn" type="button" data-price="pri_01m8yzynra8mtqbvkv9t0d8gwb" data-success="download/clipper-d0b37490d6bf.html">Buy now</button>
             </div>
           </div>
         </article>
@@ -72,7 +72,7 @@
             </ul>
             <div class="buy">
               <div class="price">$9 <small>USD</small></div>
-              <a class="btn" href="#" data-product="method-redux">Buy now</a>
+              <button class="btn" type="button" data-price="pri_01m8z00ccjcrsdkmvnygz401ew" data-success="download/redux-092bafe5675a.html">Buy now</button>
             </div>
           </div>
         </article>
@@ -90,7 +90,7 @@
             </ul>
             <div class="buy">
               <div class="price">$9 <small>USD</small></div>
-              <a class="btn" href="#" data-product="method-glitch">Buy now</a>
+              <button class="btn" type="button" data-price="pri_01m8z05ssye53qn3tpfrypg5bj" data-success="download/glitch-518f6080024b.html">Buy now</button>
             </div>
           </div>
         </article>
@@ -154,5 +154,22 @@
   </div>
 </footer>
 
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+  Paddle.Initialize({ token: "live_d2c6d034f235a10547ad5e175c6" });
+  document.querySelectorAll("button[data-price]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      Paddle.Checkout.open({
+        items: [{ priceId: b.dataset.price, quantity: 1 }],
+        settings: {
+          displayMode: "overlay",
+          theme: "light",
+          locale: "en",
+          successUrl: new URL(b.dataset.success, window.location.href).href
+        }
+      });
+    });
+  });
+</script>
 </body>
 </html>
