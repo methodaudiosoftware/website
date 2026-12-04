@@ -29,7 +29,7 @@ a:hover{color:var(--orange-dark)}
 .section{padding:72px 0}
 .section h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.02em;margin:0 0 8px}
 .section .lead{color:var(--text-soft);margin:0 0 40px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
 .card{background:#f6f4f0;border:1px solid var(--beige-2);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .shot{aspect-ratio:16/10;background:var(--grey) center/cover no-repeat;display:flex;align-items:flex-start;justify-content:flex-start;padding:14px 16px;color:#f2efe9;font-weight:700;font-size:14px;letter-spacing:.04em}
 .card .body{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
