@@ -172,8 +172,12 @@
 </footer>
 
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script src="assets/notify.js"></script>
 <script>
-  Paddle.Initialize({ token: "live_d2c6d034f235a10547ad5e175c6" });
+  Paddle.Initialize({
+    token: "live_d2c6d034f235a10547ad5e175c6",
+    eventCallback: function (e) { if (e && e.name === "checkout.completed" && window.methodNotifySale) window.methodNotifySale(); }
+  });
   document.querySelectorAll("button[data-price]").forEach(function (b) {
     b.addEventListener("click", function () {
       Paddle.Checkout.open({
