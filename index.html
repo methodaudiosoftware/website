@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method Audio — Audio plugins built with method</title>
+<meta name="description" content="Method Audio makes simple, precise audio plugins for producers. VST3 and AU for macOS and Windows.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="index.html" aria-label="Method Audio home"><img src="assets/logo.svg" alt="Method Audio"></a>
+    <nav aria-label="Main">
+      <a href="#plugins">Plugins</a>
+      <a href="#faq">FAQ</a>
+      <a href="about.html">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Audio plugins built with <span>method.</span></h1>
+      <p>Small, focused plugins for mixing and sound design. VST3 and AU for Mac and Windows. Pay once, keep it.</p>
+      <div class="tags">
+        <span class="tag">VST3</span><span class="tag">AU</span><span class="tag">macOS</span><span class="tag">Windows</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="plugins">
+    <div class="wrap">
+      <h2>Plugins</h2>
+      <p class="lead">Pay once or download free. Every download comes with the Mac and Windows installers and a short PDF guide.</p>
+
+      <div class="filters" role="group" aria-label="Filter plugins">
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All plugins</button>
+        <button type="button" class="filter" data-filter="free" aria-pressed="false">Free</button>
+        <button type="button" class="filter" data-filter="paid" aria-pressed="false">Paid</button>
+      </div>
+
+      <div class="grid">
+
+        <article class="card" data-type="free">
+          <div class="shot" role="img" aria-label="Method Clipper plugin interface" style="background-image:url('img/method-clipper.jpg')"></div>
+          <div class="body">
+            <h3>Method Clipper</h3>
+            <p>Push your track louder without the clipper eating your transients.</p>
+            <ul>
+              <li>Hard and soft clipping curves</li>
+              <li>Preserve Details mode</li>
+              <li>Built-in loudness meter (LUFS)</li>
+              <li>Colour-coded waveform display</li>
+              <li>Optional oversampling</li>
+            </ul>
+            <div class="buy">
+              <button class="btn" type="button" data-free>Free download</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="free">
+          <div class="shot" role="img" aria-label="Method Analyzer plugin interface" style="background-image:url('img/method-analyzer.jpg')"></div>
+          <div class="body">
+            <h3>Method Analyzer</h3>
+            <p>Spectrum, stereo image and loudness in one window. Leave it on the master bus and keep an eye on everything.</p>
+            <ul>
+              <li>Spectrum analyzer with adjustable FFT size, slope and averaging</li>
+              <li>Mid/Side spectrum, max hold and freeze for reference</li>
+              <li>Vectorscope and correlation meter</li>
+              <li>Loudness meter (LUFS) and colour-coded waveform</li>
+            </ul>
+            <div class="buy">
+              <button class="btn" type="button" data-free>Free download</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="paid">
+          <div class="shot" role="img" aria-label="Method Redux plugin interface" style="background-image:url('img/method-redux.jpg')"></div>
+          <div class="body">
+            <h3>Method Redux</h3>
+            <p>Bit crushing and sample rate reduction. A little for grit, a lot for broken 8-bit textures.</p>
+            <ul>
+              <li>Sample rate reduction from 40 Hz to 40 kHz</li>
+              <li>Jitter for unstable, gritty aliasing</li>
+              <li>Bit depth from 16 down to 1 bit</li>
+              <li>DC Shift</li>
+            </ul>
+            <div class="buy">
+              <div class="price">$9 <small>USD</small></div>
+              <button class="btn" type="button" data-price="pri_01m8z00ccjcrsdkmvnygz401ew" data-success="download/redux-092bafe5675a.html">Buy now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="paid">
+          <div class="shot" role="img" aria-label="Method Glitch plugin interface" style="background-image:url('img/method-glitch.jpg')"></div>
+          <div class="body">
+            <h3>Method Glitch</h3>
+            <p>Draw stutters, reverses and pitch jumps on a step grid and turn a plain drum loop into something new.</p>
+            <ul>
+              <li>Paint effects on a step sequencer</li>
+              <li>Reverse, stutter, pitch and frequency shift</li>
+              <li>Drag to reorder the effect chain</li>
+              <li>Drive, multiband compression and randomizer</li>
+            </ul>
+            <div class="buy">
+              <div class="price">$9 <small>USD</small></div>
+              <button class="btn" type="button" data-price="pri_01m8z05ssye53qn3tpfrypg5bj" data-success="download/glitch-518f6080024b.html">Buy now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="paid">
+          <div class="shot" role="img" aria-label="Method Loudness plugin interface" style="background-image:url('img/method-loudness.jpg')"></div>
+          <div class="body">
+            <h3>Method Loudness</h3>
+            <p>Turn one knob and the mix gets louder and fuller. Nothing else to set up.</p>
+            <ul>
+              <li>One-knob multiband loudness processing</li>
+              <li>Clean peak control, no clipping on the output</li>
+              <li>Input and output gain</li>
+            </ul>
+            <div class="buy">
+              <div class="price">$9 <small>USD</small></div>
+              <button class="btn" type="button" data-price="pri_01m8zkqx9xv0v0pp81er388dhh" data-success="download/loudness-9aeed5669a8a.html">Buy now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="paid">
+          <div class="shot" role="img" aria-label="Method Limiter plugin interface" style="background-image:url('img/method-limiter.jpg')"></div>
+          <div class="body">
+            <h3>Method Limiter</h3>
+            <p>A brickwall limiter for the end of your chain. It catches the peaks and leaves the punch alone.</p>
+            <ul>
+              <li>Brickwall peak limiting with 1.5 ms lookahead</li>
+              <li>Stereo-linked gain reduction</li>
+              <li>Input, gain reduction and threshold meter</li>
+            </ul>
+            <div class="buy">
+              <div class="price">$9 <small>USD</small></div>
+              <button class="btn" type="button" data-price="pri_01m8zrktcq5qpkccwc4kwdnqdt" data-success="download/limiter-a1e978a38aa6.html">Buy now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="paid">
+          <div class="shot" role="img" aria-label="Method Sidechain plugin interface" style="background-image:url('img/method-sidechain.jpg')"></div>
+          <div class="body">
+            <h3>Method Sidechain</h3>
+            <p>Ducking without setting up a compressor. Pick a curve, set the amount, and the bass gets out of the kick's way.</p>
+            <ul>
+              <li>16 fully editable volume curves with mix control</li>
+              <li>Sync, MIDI and audio trigger with Kick View</li>
+              <li>Band split for the lows or, inverted, the highs</li>
+              <li>Offset: move the ducking up to 500 ms before or after the kick</li>
+            </ul>
+            <div class="buy">
+              <div class="price">$9 <small>USD</small></div>
+              <button class="btn" type="button" data-price="pri_01m94tg5r10nbwn9kq1f5tmkbq" data-success="download/sidechain-8198dad26e44.html">Buy now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="paid">
+          <div class="shot" role="img" aria-label="Method Resynth plugin interface" style="background-image:url('img/method-resynth.jpg')"></div>
+          <div class="body">
+            <h3>Method Resynth</h3>
+            <p>Rebuilds any synth one harmonic at a time while it plays, so you can redraw its tone, pitch and formants live.</p>
+            <ul>
+              <li>Real-time resynthesis, no transfer or offline step</li>
+              <li>Draw the level of 32 harmonics, with separate curves for low and high notes</li>
+              <li>Pitch, formant, stretch, noise, brilliance, odd/even and more</li>
+              <li>2 macros and 3 drawable LFOs to animate any knob</li>
+            </ul>
+            <div class="buy">
+              <div class="price">$20 <small>USD</small></div>
+              <button class="btn" type="button" data-price="pri_01m94tt12ctffv8pqdwdy97cfh" data-success="download/resynth-cf6d318f0804.html">Buy now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="paid">
+          <div class="shot" role="img" aria-label="Method Rise plugin interface" style="background-image:url('img/method-rise.jpg')"></div>
+          <div class="body">
+            <h3>Method Rise</h3>
+            <p>One knob for build-ups and transitions. Automate it over a few bars and filters, reverb, delay, noise and gates come in on their own.</p>
+            <ul>
+              <li>43 presets: 26 build-ups and 17 transitions</li>
+              <li>Filters, reverb, delay, gates, noise, crush and more, all synced to your tempo</li>
+              <li>Stereo: keep, open or close the image as it rises</li>
+              <li>Optional output clipper; untouched sound at 0 %</li>
+            </ul>
+            <div class="buy">
+              <div class="price">$9 <small>USD</small></div>
+              <button class="btn" type="button" data-price="pri_01m94vahewrcd5ndpmr6z886r6" data-success="download/rise-0c1d0bd06cc3.html">Buy now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="paid">
+          <div class="shot" role="img" aria-label="Method Amp plugin interface" style="background-image:url('img/method-amp.jpg')"></div>
+          <div class="body">
+            <h3>Method Amp</h3>
+            <p>Seven amp models, from clean to heavy. Made for guitars, but try it on bass, synths and drums too.</p>
+            <ul>
+              <li>7 models: Clean, Boost, Blues, Rock, Lead, Heavy and Bass</li>
+              <li>Gain, Bass, Middle, Treble, Presence and Volume</li>
+              <li>Dry/Wet control for parallel saturation</li>
+              <li>Mono or dual (stereo) output</li>
+            </ul>
+            <div class="buy">
+              <div class="price">$9 <small>USD</small></div>
+              <button class="btn" type="button" data-price="pri_01m97axf4yf3yptk16hjwmrghz" data-success="download/amp-66f1a01849da.html">Buy now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="paid">
+          <div class="shot" role="img" aria-label="Method Pitch plugin interface" style="background-image:url('img/method-pitch.jpg')"></div>
+          <div class="body">
+            <h3>Method Pitch</h3>
+            <p>Shifts pitch and timbre up to two octaves and keeps the notes in tune. Draw an LFO for pitch dives that follow your song.</p>
+            <ul>
+              <li>Pitch and timbre on one X/Y screen, linked or independent</li>
+              <li>Range from &plusmn;1 to &plusmn;24 semitones</li>
+              <li>Drawable LFO synced to your song: up, down or both</li>
+              <li>Mix control for harmonies and parallel effects</li>
+            </ul>
+            <div class="buy">
+              <div class="price">$9 <small>USD</small></div>
+              <button class="btn" type="button" data-price="pri_01m97kgv9350xnbjwb9sjzyjxv" data-success="download/pitch-776bf54b7e90.html">Buy now</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-type="paid">
+          <div class="shot" role="img" aria-label="Method EQ plugin interface" style="background-image:url('img/method-eq.jpg')"></div>
+          <div class="body">
+            <h3>Method EQ</h3>
+            <p>Up to 24 bands, dynamic EQ, and LFOs you can link to any band so the EQ moves with the track.</p>
+            <ul>
+              <li>24 bands, dynamic EQ and spectral dynamics</li>
+              <li>Up to 4 drawable LFOs and a macro, link any band in one click</li>
+              <li>Zero latency or linear phase, mid/side per band</li>
+              <li>EQ Sketch, EQ Match, Auto Gain and analog character</li>
+            </ul>
+            <div class="buy">
+              <div class="price">$9 <small>USD</small></div>
+              <button class="btn" type="button" data-price="pri_01m98wvrqxjjg64x8e4893ym48" data-success="download/eq-8ee2ee83ea1d.html">Buy now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="paid">
+          <div class="shot" role="img" aria-label="Method Shifter plugin interface" style="background-image:url('img/method-shifter.jpg')"></div>
+          <div class="body">
+            <h3>Method Shifter</h3>
+            <p>Frequency shifting on just one band. Metallic, robotic tones in the mids while the sub stays solid.</p>
+            <ul>
+              <li>3 bands: shift only the middle, keep the sub clean</li>
+              <li>±10 kHz shift with keytrack, stereo spread and mix</li>
+              <li>Drawable LFO, link any knob in one click</li>
+              <li>HQ mode with no aliasing, output clipper</li>
+            </ul>
+            <div class="buy">
+              <div class="price">$9 <small>USD</small></div>
+              <button class="btn" type="button" data-price="pri_01m99p6ga1158pt6wf2vknna0j" data-success="download/shifter-1aa607b1cee9.html">Buy now</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="paid">
+          <div class="shot" role="img" aria-label="Method Pre-Verb plugin interface" style="background-image:url('img/method-preverb.jpg')"></div>
+          <div class="body">
+            <h3>Method Pre-Verb</h3>
+            <p>Reverse reverb in real time. The tail swells into the hit, or answers right after it. No bouncing or flipping audio by hand.</p>
+            <ul>
+              <li>Swell before the hit (BEFORE) or after it (AFTER + offset)</li>
+              <li>Tempo-synced length from 1/16 to 2 bars</li>
+              <li>4 eras: 60s spring, 70s plate, 80s digital, modern</li>
+              <li>Shape, gap, damp, tail, width, 21 presets</li>
+            </ul>
+            <div class="buy">
+              <div class="price">$9 <small>USD</small></div>
+              <button class="btn" type="button" data-price="pri_01m9a2hjjq8w4dqjbz5qn411wh" data-success="download/preverb-7daae8857e31.html">Buy now</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="wrap">
+      <h2>Why Method Audio</h2>
+      <p class="lead">Same rules for every plugin: one job, few controls, low CPU.</p>
+      <div class="feats">
+        <div><h3><span class="dot"></span>Focused</h3><p>If a control doesn't help, it doesn't go in.</p></div>
+        <div><h3><span class="dot"></span>Light on CPU</h3><p>Use them on every track of a full session.</p></div>
+        <div><h3><span class="dot"></span>Mac &amp; Windows</h3><p>VST3 and AU. Tested in FL Studio and Ableton Live.</p></div>
+        <div><h3><span class="dot"></span>Pay once</h3><p>No subscriptions and no accounts. Buy it and it's yours.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <h2>FAQ</h2>
+      <details>
+        <summary>Which formats and systems are supported?</summary>
+        <p>All plugins are available as VST3 and AU on macOS, and VST3 on Windows (64-bit). Each purchase includes both installers.</p>
+      </details>
+      <details>
+        <summary>How do I get my plugin after buying?</summary>
+        <p>Right after checkout you receive an email with your personal download link, valid for 7 days. The download includes the installers for macOS and Windows and the user guide.</p>
+      </details>
+      <details>
+        <summary>Which DAWs work?</summary>
+        <p>Any DAW that loads VST3 or AU plugins, like FL Studio, Ableton Live, Logic Pro, Cubase, Studio One, Bitwig or Reaper. We test in FL Studio and Ableton Live.</p>
+      </details>
+      <details>
+        <summary>Why do free plugins ask for my email?</summary>
+        <p>That's where we send the download link. You'll also get an email when there's a new plugin or update, and you can unsubscribe from any of them.</p>
+      </details>
+      <details>
+        <summary>The plugin doesn't show up in my DAW. What do I do?</summary>
+        <p>Restart the DAW or run a plugin rescan, then look under Method Audio. On Mac, Logic Pro uses the AU version. Still nothing? Email us with your system and DAW and we'll sort it out.</p>
+      </details>
+      <details>
+        <summary>Who processes my payment?</summary>
+        <p>Orders are processed by our online reseller Paddle.com, who is the Merchant of Record for all our orders. You can pay with credit or debit card, PayPal and other local payment methods.</p>
+      </details>
+      <details>
+        <summary>Can I get a refund?</summary>
+        <p>Because plugins are digital goods delivered instantly, all sales are final. See our <a href="refund.html">Refund Policy</a> for details. If something doesn't work, contact us and we'll help you get it running.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="contact" style="padding-top:0">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="lead">Questions, support or feedback: <a href="mailto:methodaudiosoftware@gmail.com">methodaudiosoftware@gmail.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-light.svg" alt="Method Audio">
+    <div>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="refund.html">Refund Policy</a>
+      <span>© 2026 Method Audio</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script src="assets/notify.js"></script>
+<script>
+  Paddle.Initialize({
+    token: "live_d2c6d034f235a10547ad5e175c6",
+    eventCallback: function (e) { if (e && e.name === "checkout.completed" && window.methodNotifySale) window.methodNotifySale(); }
+  });
+  document.querySelectorAll("button[data-price]").forEach(function (b) {
+    if (!/^pri_/.test(b.dataset.price)) { b.disabled = true; b.textContent = "Coming soon"; return; }
+    b.addEventListener("click", function () {
+      Paddle.Checkout.open({
+        items: [{ priceId: b.dataset.price, quantity: 1 }],
+        settings: {
+          displayMode: "overlay",
+          theme: "light",
+          locale: "en",
+          successUrl: new URL(b.dataset.success, window.location.href).href
+        }
+      });
+    });
+  });
+</script>
+
+<div class="free-modal" id="free-modal" hidden>
+  <div class="free-box" role="dialog" aria-modal="true" aria-label="Free download">
+    <button class="free-close" type="button" aria-label="Close">&times;</button>
+    <iframe id="free-frame" title="Free download form" loading="lazy"></iframe>
+  </div>
+</div>
+<script>
+  (function () {
+    var FORM_URL = "https://5ec15dd3.sibforms.com/v2/serve/MUIFAOYsGNDJ6q9knaH07T5Xq7FaKTflo8Do7Mv3DHvth5ezhllJTZQqXSrDB52nzazOQKMFCpOeMFKaxvx5LjAHfm4pTpePIk9j2IB3PBgG_zsPEC1nwLsD5VG_yJ3bLkP9zeF-MaYQ8Cy9Mq2Ss3wfAYP-Gk3AIP6hyL0Fqvt0IV9z6DeLNBYfZmT-MMcbPwZZEaWpWhCju8Q1dQ==";
+    var m = document.getElementById("free-modal"), f = document.getElementById("free-frame");
+    function close() { m.hidden = true; }
+    document.querySelectorAll("button[data-free]").forEach(function (b) {
+      b.addEventListener("click", function () { if (!f.src) f.src = FORM_URL; m.hidden = false; });
+    });
+    m.addEventListener("click", function (e) { if (e.target === m) close(); });
+    m.querySelector(".free-close").addEventListener("click", close);
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  })();
+</script>
+<script>
+  (function () {
+    var btns = document.querySelectorAll(".filter"), cards = document.querySelectorAll(".grid .card[data-type]");
+    btns.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var f = b.dataset.filter;
+        btns.forEach(function (x) { var on = x === b; x.classList.toggle("is-active", on); x.setAttribute("aria-pressed", on); });
+        cards.forEach(function (c) { c.hidden = f !== "all" && c.dataset.type !== f; });
+      });
+    });
+  })();
+</script>
+</body>
+</html>
